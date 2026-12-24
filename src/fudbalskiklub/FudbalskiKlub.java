@@ -73,11 +73,13 @@ public class FudbalskiKlub {
         utakmice.add(utakmica);
     }
 
+
     public void prikaziUtakmice() {
-        for (Utakmica utakmica : utakmice) {
-            System.out.println(utakmica);
-        }
+    for (Utakmica utakmica : utakmice) {
+        System.out.println(naziv + " - " + utakmica);
+    	}
     }
+
 
     public int getBrojIgraca() {
         return igraci.size();

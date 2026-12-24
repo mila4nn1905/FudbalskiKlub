@@ -8,7 +8,7 @@ public class Main {
 
         Scanner unos = new Scanner(System.in);
 
-        FudbalskiKlub klub = new FudbalskiKlub("FK Novi Sad");
+        FudbalskiKlub klub = new FudbalskiKlub("FK Proleter");
 
         klub.dodajIgraca(new Golman("Marko", 25, 1));
         klub.dodajIgraca(new OdbrambeniIgrac("Nikola", 27, 5));

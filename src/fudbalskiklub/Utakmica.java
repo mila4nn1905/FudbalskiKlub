@@ -45,9 +45,11 @@ public class Utakmica {
         this.njihoviGolovi = njihoviGolovi;
     }
 
+   
     @Override
     public String toString() {
-        return "FK Novi Sad - " + protivnik + " "
-                + nasiGolovi + ":" + njihoviGolovi;
-    }
+    	return protivnik + " " + nasiGolovi + ":" + njihoviGolovi;
 }
+
+    }
+
